@@ -4,7 +4,7 @@ I used two datasets to answer different prediction questions. For the NYC Airbnb
 
 ## YouTube walkthroughs
 
-- **Part 1 – NYC Airbnb:** YouTube:
+- **Part 1 – NYC Airbnb:** YouTube: https://youtu.be/Mp7fKWdEAgg
 - **Part 2 – Air Quality:** YouTube:
 
 ## Part 1 – NYC Airbnb Nightly Price Prediction
