@@ -6,9 +6,11 @@ Can air-quality sensors predict next hour’s carbon monoxide (CO) concentration
 
 # File & Contents 
 
-[02_Air_Quality_TimeSeries.ipynb](./02_Air_Quality_TimeSeries.ipynb) | Executed Colab notebook with the analysis, model comparisons, and plots |
-[AirQuality.csv](./AirQuality.csv) | Original hourly pollutant, sensor, temperature, and humidity readings |
-[air_quality_artifacts.zip](./air_quality_artifacts.zip) | Prepared datasets, model scores, timestamped predictions, diagnostic plot, feature rankings, and anomaly audit |
+[02_Air_Quality_TimeSeries.ipynb](./02_Air_Quality_TimeSeries.ipynb) | Executed Colab notebook with the analysis, model comparisons, and plots 
+
+[AirQuality.csv](./AirQuality.csv) | Original hourly pollutant, sensor, temperature, and humidity readings 
+
+[air_quality_artifacts.zip](./air_quality_artifacts.zip) | Prepared datasets, model scores, timestamped predictions, diagnostic plot, feature rankings, and anomaly audit
 
 ## Data preparation and exploration
 
