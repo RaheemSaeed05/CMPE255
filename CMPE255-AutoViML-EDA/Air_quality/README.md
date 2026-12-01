@@ -14,7 +14,7 @@ Can air-quality sensors predict next hour’s carbon monoxide (CO) concentration
 
 ## Data preparation and exploration
 
-After removing empty rows and columns, the dataset contained 9,357 consecutive hourly timestamps from March 2004 through April 2005. I treated `-200` as a missing reading and dropped `NMHC(GT)` because more than 80% of its training values were missing.
+After removing empty rows and columns, the dataset contained 9,357 consecutive hourly timestamps from March 2004 through April 2005. I treated -200 as a missing reading and dropped NMHC(GT) because more than 80% of its training values were missing.
 
 CO concentrations tended to peak around 9 AM and 7 PM. To capture that pattern, I combined the hour of day with current sensor readings, previous CO readings, and rolling averages. Each forecast used only information available through the current hour. I kept the splits in chronological order and scored predictions only when the next hour had an observed CO value.
 
