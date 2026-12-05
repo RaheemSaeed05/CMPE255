@@ -1,0 +1,10 @@
+{
+  "dataset": "titanic",
+  "role": "split",
+  "skill": "split-profile",
+  "skill_sha256": "64a62a8746c6657eb7671162d54152ed04aaaac8fa7b77408125c9d6d9321dfd",
+  "development_rows": 713,
+  "sealed_rows": 178,
+  "row_overlap": 0,
+  "group_overlap": 0
+}

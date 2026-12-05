@@ -1,0 +1,10 @@
+{
+  "dataset": "adult",
+  "role": "split",
+  "skill": "split-profile",
+  "skill_sha256": "64a62a8746c6657eb7671162d54152ed04aaaac8fa7b77408125c9d6d9321dfd",
+  "development_rows": 26030,
+  "sealed_rows": 6507,
+  "row_overlap": 0,
+  "group_overlap": 0
+}

@@ -1,0 +1,8 @@
+{
+  "dataset": "titanic",
+  "role": "audit",
+  "skill": "audit-holdout",
+  "skill_sha256": "3234cbc82280b18af7aa43aa8bd839364c8ebf8854c2cb0883bddfa9ea0da6ff",
+  "holdout_rows": 178,
+  "selection_sha256": "ad05f7827911a68e9da293faed6b4395a8ecf84f7191a342c04d54ecc604d666"
+}

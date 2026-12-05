@@ -1,0 +1,94 @@
+{
+  "dataset": "titanic",
+  "source": "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv",
+  "sha256": "4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7",
+  "development_rows": 713,
+  "holdout_rows": 178,
+  "raw_rows": 891,
+  "exact_source_duplicates_removed": 0,
+  "features": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Embarked"
+  ],
+  "group_rule": "same predictors or shared ticket",
+  "development_groups": 452,
+  "holdout_groups": 118,
+  "shared_groups": 0,
+  "outer_split": "first fold of 5-way shuffled StratifiedGroupKFold, seed 255",
+  "development_profile": {
+    "class_counts": {
+      "0": 439,
+      "1": 274
+    },
+    "positive_rate": 0.38429172510518933,
+    "features": {
+      "Pclass": {
+        "missing": 0,
+        "distinct": 3,
+        "top_counts": {
+          "3": 389,
+          "1": 171,
+          "2": 153
+        }
+      },
+      "Sex": {
+        "missing": 0,
+        "distinct": 2,
+        "top_counts": {
+          "male": 469,
+          "female": 244
+        }
+      },
+      "Age": {
+        "missing": 135,
+        "distinct": 78,
+        "quartiles": [
+          20.0,
+          28.0,
+          38.0
+        ]
+      },
+      "SibSp": {
+        "missing": 0,
+        "distinct": 7,
+        "quartiles": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "Parch": {
+        "missing": 0,
+        "distinct": 7,
+        "quartiles": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Fare": {
+        "missing": 0,
+        "distinct": 211,
+        "quartiles": [
+          7.925,
+          15.2458,
+          31.275
+        ]
+      },
+      "Embarked": {
+        "missing": 0,
+        "distinct": 3,
+        "top_counts": {
+          "S": 534,
+          "C": 114,
+          "Q": 65
+        }
+      }
+    }
+  }
+}

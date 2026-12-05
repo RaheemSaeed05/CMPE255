@@ -1,0 +1,8 @@
+{
+  "dataset": "adult",
+  "role": "select",
+  "skill": "select-model",
+  "skill_sha256": "fb73e69d8b5feecb53f764f172e3bd1b7fa0b06020304934f38573f25f994452",
+  "winner": "random_forest",
+  "selection_sha256": "49405855a94d76dacc38c9bc1caa311ca1063bd03d8c952639648a9a61a0597c"
+}

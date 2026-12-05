@@ -1,0 +1,8 @@
+{
+  "dataset": "adult",
+  "role": "audit",
+  "skill": "audit-holdout",
+  "skill_sha256": "3234cbc82280b18af7aa43aa8bd839364c8ebf8854c2cb0883bddfa9ea0da6ff",
+  "holdout_rows": 6507,
+  "selection_sha256": "49405855a94d76dacc38c9bc1caa311ca1063bd03d8c952639648a9a61a0597c"
+}

@@ -1,0 +1,135 @@
+{
+  "dataset": "adult",
+  "source": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+  "sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb",
+  "development_rows": 26030,
+  "holdout_rows": 6507,
+  "raw_rows": 32561,
+  "exact_source_duplicates_removed": 24,
+  "features": [
+    "age",
+    "workclass",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "group_rule": "same predictors",
+  "development_groups": 21739,
+  "holdout_groups": 5443,
+  "shared_groups": 0,
+  "outer_split": "first fold of 5-way shuffled StratifiedGroupKFold, seed 255",
+  "development_profile": {
+    "class_counts": {
+      "0": 19759,
+      "1": 6271
+    },
+    "positive_rate": 0.2409143296196696,
+    "features": {
+      "age": {
+        "missing": 0,
+        "distinct": 72,
+        "quartiles": [
+          28.0,
+          37.0,
+          48.0
+        ]
+      },
+      "workclass": {
+        "missing": 1458,
+        "distinct": 8,
+        "top_counts": {
+          "Private": 18115,
+          "Self-emp-not-inc": 2021,
+          "Local-gov": 1688,
+          "State-gov": 1044,
+          "Self-emp-inc": 908
+        }
+      },
+      "education-num": {
+        "missing": 0,
+        "distinct": 16,
+        "quartiles": [
+          9.0,
+          10.0,
+          13.0
+        ]
+      },
+      "marital-status": {
+        "missing": 0,
+        "distinct": 7,
+        "top_counts": {
+          "Married-civ-spouse": 12006,
+          "Never-married": 8521,
+          "Divorced": 3544,
+          "Separated": 824,
+          "Widowed": 787
+        }
+      },
+      "occupation": {
+        "missing": 1463,
+        "distinct": 14,
+        "top_counts": {
+          "Prof-specialty": 3327,
+          "Exec-managerial": 3246,
+          "Craft-repair": 3237,
+          "Adm-clerical": 3043,
+          "Sales": 2959
+        }
+      },
+      "relationship": {
+        "missing": 0,
+        "distinct": 6,
+        "top_counts": {
+          "Husband": 10576,
+          "Not-in-family": 6656,
+          "Own-child": 4017,
+          "Unmarried": 2737,
+          "Wife": 1251
+        }
+      },
+      "capital-gain": {
+        "missing": 0,
+        "distinct": 118,
+        "quartiles": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capital-loss": {
+        "missing": 0,
+        "distinct": 90,
+        "quartiles": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "hours-per-week": {
+        "missing": 0,
+        "distinct": 92,
+        "quartiles": [
+          40.0,
+          40.0,
+          45.0
+        ]
+      },
+      "native-country": {
+        "missing": 456,
+        "distinct": 40,
+        "top_counts": {
+          "United-States": 23324,
+          "Mexico": 502,
+          "Philippines": 153,
+          "Germany": 117,
+          "Canada": 103
+        }
+      }
+    }
+  }
+}

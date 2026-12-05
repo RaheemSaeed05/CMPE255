@@ -1,0 +1,40 @@
+{
+  "winner": {
+    "average_precision": 0.9012369493034716,
+    "roc_auc": 0.9151069518716578,
+    "accuracy": 0.8595505617977528,
+    "balanced_accuracy": 0.8498663101604278,
+    "precision": 0.8208955223880597,
+    "recall": 0.8088235294117647,
+    "f1": 0.8148148148148148,
+    "confusion_matrix": [
+      [
+        98,
+        12
+      ],
+      [
+        13,
+        55
+      ]
+    ]
+  },
+  "baseline": {
+    "average_precision": 0.38202247191011235,
+    "roc_auc": 0.5,
+    "accuracy": 0.6179775280898876,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        110,
+        0
+      ],
+      [
+        68,
+        0
+      ]
+    ]
+  }
+}

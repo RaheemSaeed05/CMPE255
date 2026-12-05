@@ -1,0 +1,8 @@
+{
+  "dataset": "titanic",
+  "role": "select",
+  "skill": "select-model",
+  "skill_sha256": "fb73e69d8b5feecb53f764f172e3bd1b7fa0b06020304934f38573f25f994452",
+  "winner": "random_forest",
+  "selection_sha256": "ad05f7827911a68e9da293faed6b4395a8ecf84f7191a342c04d54ecc604d666"
+}
