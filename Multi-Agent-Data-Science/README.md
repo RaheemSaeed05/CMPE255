@@ -3,6 +3,7 @@
 Can the same three data-science skills produce a credible estimate of performance on two different classification tasks? Three separate Codex agents executed the split, model selection and final audit on Titanic survival and Adult Income. Each agent followed a repository-local SKILL.md and passed its result to the next role. The saved decisions and metrics let a reviewer trace both experiments without calling a language model.
 
 [Full study with EDA, fold scores and error analysis](REPORT.md)
+[Video Walkthrough](https://youtu.be/CVfi7IekQ2U)
 
 
 | Task | Development / final rows | Selected classifier | Mean development AP | Final AP | Prior baseline AP | Final recall |
